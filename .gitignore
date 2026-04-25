@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# ChromaDB persistent data (we use in-memory, but just in case)
+chroma_data/
+
+# OS
+.DS_Store
+Thumbs.db
